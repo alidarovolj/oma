@@ -1,0 +1,6 @@
+[submodule "vue-composition-app"]
+	path = vue-composition-app
+	url = git@github.com:alidarovolj/vue-composition-app.git
+[submodule "vue-options-app"]
+	path = vue-options-app
+	url = git@github.com:alidarovolj/vue-options-app.git
